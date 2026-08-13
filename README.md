@@ -71,4 +71,4 @@ flutter run -d chrome
 
 ## Auteur
 
-Projet de certification Flutter — Multi-screen app with navigation.
+Projet d'apprentissage Flutter — Multi-screen app with navigation.
