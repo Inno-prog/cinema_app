@@ -55,15 +55,11 @@ flutter run -d chrome
 
 ## Captures d'écran
 
-> Captures à réaliser après lancement :
-
-- **Accueil** (liste) — recherche et filtre par genre
-- **Accueil** (grille) — vue tablette
-- **Détail film** — SliverAppBar + Stack + infos
-- **Favoris** — liste des films aimés
-- **Formulaire avis** — validation des champs
-- **Paramètres** — bascule thème clair/sombre
-- **Thème sombre** — appli en mode nuit
+![Accueil](assets/images/page%20d'accueil%20et%20liste%20des%20films.jpeg)
+![Détail film](assets/images/details%20d'un%20film.jpeg)
+![Favoris](assets/images/liste%20de%20mes%20favoris.jpeg)
+![Formulaire avis](assets/images/donner%20un%20avis%20.jpeg)
+![Paramètres](assets/images/pages%20des%20paramètres.jpeg)
 
 ## Points techniques
 
